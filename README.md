@@ -31,3 +31,9 @@
 ## 📫 Connect With Me
 - GitHub: https://github.com/YOUR_USERNAME
 - LinkedIn: Add your LinkedIn URL here
+
+- ## 🧰 Languages and Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,mysql,fastapi,git,github,vscode" />
+</p>
